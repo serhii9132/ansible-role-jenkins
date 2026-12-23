@@ -2,8 +2,7 @@
 driver:
   name: molecule-proxmox
   options:
-    proxmox_secrets: $HOME/.molecule/proxmox-secrets.yml
-    full: true
+    proxmox_secrets: ${PROXMOX_SECRETS_FILE}
 
 platforms:
   - name: "molecule-${os}"
