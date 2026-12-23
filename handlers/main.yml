@@ -1,6 +1,0 @@
----
-- name: Start Jenkins service
-  ansible.builtin.service:
-    name: jenkins
-    enabled: true
-    state: started

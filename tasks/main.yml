@@ -2,7 +2,7 @@
 - name: Install prerequisite packages
   ansible.builtin.apt:
     update_cache: true
-    name: "{{ __jenkins__dependencies }}"
+    name: "{{ __jenkins_dependencies }}"
 
 - name: Add the Jenkins repository to APT sources
   ansible.builtin.deb822_repository:
@@ -17,4 +17,3 @@
   ansible.builtin.apt:
     update_cache: true
     name: jenkins
-  notify: Start Jenkins service
